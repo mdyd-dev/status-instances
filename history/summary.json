@@ -30,16 +30,16 @@
     "url": "https://www.platformos.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.platformos.com.ico",
     "slug": "marketing-page",
-    "status": "down",
+    "status": "up",
     "uptime": "99.91%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.16%",
+    "uptimeWeek": "99.88%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.60%",
-    "time": 784,
-    "timeDay": 365,
-    "timeWeek": 604,
-    "timeMonth": 631,
+    "time": 785,
+    "timeDay": 545,
+    "timeWeek": 637,
+    "timeMonth": 640,
     "timeYear": 776,
     "dailyMinutesDown": {
       "2026-03-14": 49,
@@ -61,7 +61,7 @@
       "2026-08-24": 19,
       "2026-08-23": 24,
       "2026-08-29": 19,
-      "2026-12-20": 2
+      "2026-12-20": 12
     }
   },
   {
@@ -69,17 +69,17 @@
     "url": "https://examples.platform-os.com",
     "icon": "https://icons.duckduckgo.com/ip3/examples.platform-os.com.ico",
     "slug": "examples",
-    "status": "down",
+    "status": "up",
     "uptime": "99.91%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.17%",
+    "uptimeWeek": "99.88%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.61%",
-    "time": 398,
-    "timeDay": 266,
-    "timeWeek": 354,
-    "timeMonth": 345,
-    "timeYear": 378,
+    "time": 399,
+    "timeDay": 321,
+    "timeWeek": 362,
+    "timeMonth": 348,
+    "timeYear": 379,
     "dailyMinutesDown": {
       "2026-01-13": 13,
       "2026-03-14": 45,
@@ -100,7 +100,7 @@
       "2026-08-24": 19,
       "2026-08-23": 19,
       "2026-08-29": 18,
-      "2026-12-20": 1
+      "2026-12-20": 12
     }
   },
   {
@@ -108,17 +108,17 @@
     "url": "https://community.platformos.com",
     "icon": "https://icons.duckduckgo.com/ip3/community.platformos.com.ico",
     "slug": "community-site",
-    "status": "down",
+    "status": "up",
     "uptime": "99.85%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.18%",
+    "uptimeWeek": "99.88%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.57%",
-    "time": 1311,
-    "timeDay": 415,
-    "timeWeek": 609,
-    "timeMonth": 721,
-    "timeYear": 983,
+    "time": 1309,
+    "timeDay": 526,
+    "timeWeek": 625,
+    "timeMonth": 722,
+    "timeYear": 982,
     "dailyMinutesDown": {
       "2026-04-02": 204,
       "2026-04-08": 29,
@@ -140,7 +140,7 @@
       "2026-08-24": 19,
       "2026-08-23": 14,
       "2026-08-29": 18,
-      "2026-12-20": 1
+      "2026-12-20": 12
     }
   },
   {
@@ -148,17 +148,17 @@
     "url": "https://partners.platformos.com",
     "icon": "https://icons.duckduckgo.com/ip3/partners.platformos.com.ico",
     "slug": "partner-portal",
-    "status": "down",
+    "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.20%",
+    "uptimeWeek": "99.89%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.61%",
-    "time": 486,
-    "timeDay": 335,
-    "timeWeek": 476,
-    "timeMonth": 539,
-    "timeYear": 504,
+    "time": 487,
+    "timeDay": 465,
+    "timeWeek": 504,
+    "timeMonth": 545,
+    "timeYear": 505,
     "dailyMinutesDown": {
       "2026-01-13": 12,
       "2026-02-23": 22,
@@ -180,7 +180,7 @@
       "2026-08-24": 19,
       "2026-08-23": 9,
       "2026-08-29": 18,
-      "2026-12-20": 1
+      "2026-12-20": 12
     }
   },
   {
@@ -188,16 +188,16 @@
     "url": "https://prod01.sydney.platformos.com/_status",
     "icon": "https://icons.duckduckgo.com/ip3/prod01.sydney.platformos.com.ico",
     "slug": "sydney",
-    "status": "down",
+    "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.21%",
+    "uptimeWeek": "99.89%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.59%",
     "time": 902,
-    "timeDay": 652,
-    "timeWeek": 719,
-    "timeMonth": 817,
+    "timeDay": 714,
+    "timeWeek": 733,
+    "timeMonth": 818,
     "timeYear": 919,
     "dailyMinutesDown": {
       "2026-01-13": 12,
@@ -225,7 +225,7 @@
       "2026-08-23": 4,
       "2026-08-29": 18,
       "2026-11-10": 9,
-      "2026-12-20": 1
+      "2026-12-20": 11
     }
   },
   {
@@ -233,16 +233,16 @@
     "url": "https://prod01.oregon.platform-os.com/_status",
     "icon": "https://icons.duckduckgo.com/ip3/prod01.oregon.platform-os.com.ico",
     "slug": "oregon",
-    "status": "down",
+    "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.62%",
-    "time": 395,
-    "timeDay": 183,
-    "timeWeek": 249,
-    "timeMonth": 275,
+    "uptimeDay": "99.23%",
+    "uptimeWeek": "99.89%",
+    "uptimeMonth": "99.97%",
+    "uptimeYear": "99.61%",
+    "time": 396,
+    "timeDay": 286,
+    "timeWeek": 276,
+    "timeMonth": 282,
     "timeYear": 386,
     "dailyMinutesDown": {
       "2026-01-13": 11,
@@ -265,7 +265,7 @@
       "2026-08-07": 78,
       "2026-08-24": 19,
       "2026-08-29": 18,
-      "2026-12-20": 1
+      "2026-12-20": 11
     }
   },
   {
@@ -273,17 +273,17 @@
     "url": "https://prod01.london.platform-os.com/_status",
     "icon": "https://icons.duckduckgo.com/ip3/prod01.london.platform-os.com.ico",
     "slug": "london",
-    "status": "down",
+    "status": "up",
     "uptime": "99.86%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.24%",
+    "uptimeWeek": "99.89%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.40%",
-    "time": 645,
-    "timeDay": 630,
-    "timeWeek": 979,
-    "timeMonth": 1049,
-    "timeYear": 659,
+    "time": 647,
+    "timeDay": 881,
+    "timeWeek": 1024,
+    "timeMonth": 1060,
+    "timeYear": 660,
     "dailyMinutesDown": {
       "2026-03-14": 17,
       "2026-06-03": 320,
@@ -304,7 +304,7 @@
       "2026-08-29": 17,
       "2026-10-15": 875,
       "2026-10-14": 387,
-      "2026-12-20": 0
+      "2026-12-20": 11
     }
   },
   {
