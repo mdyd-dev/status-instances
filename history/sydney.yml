@@ -1,7 +1,7 @@
 url: https://prod01.sydney.platformos.com/_status
-status: up
-code: 200
-responseTime: 678
-lastUpdated: 2026-12-19T23:07:07.249Z
+status: down
+code: 403
+responseTime: 625
+lastUpdated: 2026-12-20T12:15:38.197Z
 startTime: 2021-05-14T12:32:45.000Z
 generator: Upptime <https://github.com/upptime/upptime>
